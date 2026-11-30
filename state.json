@@ -316,7 +316,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795087998_8263.jpg",
     "product_budget": 50,
     "is_sold_out": false,
-    "total_count": 9,
+    "total_count": 10,
     "effectively_sold_out": false
   },
   "2088": {
@@ -2444,8 +2444,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1789042431_3977.jpg",
     "product_budget": 320,
     "is_sold_out": false,
-    "total_count": 318,
-    "effectively_sold_out": false
+    "total_count": 320,
+    "effectively_sold_out": true
   },
   "1900": {
     "name": "2% Salicylic Acid Body Acne Wash for Men (300 ml)",
@@ -2828,7 +2828,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1793794937_7274.jpg",
     "product_budget": 30,
     "is_sold_out": false,
-    "total_count": null,
+    "total_count": 1,
     "effectively_sold_out": false
   },
   "1956": {
@@ -3628,7 +3628,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1789042562_6633.jpg",
     "product_budget": 300,
     "is_sold_out": false,
-    "total_count": 205,
+    "total_count": 209,
     "effectively_sold_out": false
   },
   "1902": {
