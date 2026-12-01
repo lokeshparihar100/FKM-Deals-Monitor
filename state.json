@@ -796,7 +796,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1792157002_3408.jpg",
     "product_budget": 600,
     "is_sold_out": false,
-    "total_count": 439,
+    "total_count": 440,
     "effectively_sold_out": false
   },
   "2205": {
@@ -1340,7 +1340,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794977678_4117.jpg",
     "product_budget": 75,
     "is_sold_out": false,
-    "total_count": 56,
+    "total_count": 59,
     "effectively_sold_out": false
   },
   "1805": {
@@ -1500,7 +1500,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 238,
+    "total_count": 239,
     "effectively_sold_out": false
   },
   "2051": {
@@ -1532,7 +1532,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794976842_4316.jpg",
     "product_budget": 80,
     "is_sold_out": false,
-    "total_count": 76,
+    "total_count": 77,
     "effectively_sold_out": false
   },
   "1864": {
@@ -1708,8 +1708,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794977323_1606.jpg",
     "product_budget": 75,
     "is_sold_out": false,
-    "total_count": 71,
-    "effectively_sold_out": false
+    "total_count": 75,
+    "effectively_sold_out": true
   },
   "2204": {
     "name": "Noir Dice (16x16x16 mm) , Position Dice For Couples",
