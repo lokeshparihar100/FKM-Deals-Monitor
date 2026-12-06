@@ -460,8 +460,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796285261_6819.jpg",
     "product_budget": 15,
     "is_sold_out": false,
-    "total_count": 14,
-    "effectively_sold_out": false
+    "total_count": 15,
+    "effectively_sold_out": true
   },
   "2196": {
     "name": "Self Design Babydoll - Burgunday",
@@ -2028,7 +2028,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 264,
+    "total_count": 265,
     "effectively_sold_out": false
   },
   "1874": {
