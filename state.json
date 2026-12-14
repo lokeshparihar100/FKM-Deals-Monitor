@@ -636,8 +636,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797238907_8743.jpg",
     "product_budget": 3,
     "is_sold_out": false,
-    "total_count": 2,
-    "effectively_sold_out": false
+    "total_count": 3,
+    "effectively_sold_out": true
   },
   "2333": {
     "name": "Multivitamin Tablets for Women ( 60 Counts )",
@@ -1724,7 +1724,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1788352893_2053.jpg",
     "product_budget": 70,
     "is_sold_out": false,
-    "total_count": 67,
+    "total_count": 68,
     "effectively_sold_out": false
   },
   "1280": {
@@ -1820,7 +1820,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796715507_4964.jpg",
     "product_budget": 210,
     "is_sold_out": false,
-    "total_count": 210,
+    "total_count": 211,
     "effectively_sold_out": true
   },
   "1278": {
@@ -1868,7 +1868,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796283234_6716.jpg",
     "product_budget": 150,
     "is_sold_out": false,
-    "total_count": 103,
+    "total_count": 104,
     "effectively_sold_out": false
   },
   "2200": {
@@ -2012,7 +2012,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794577567_7455.jpg",
     "product_budget": 300,
     "is_sold_out": false,
-    "total_count": 152,
+    "total_count": 153,
     "effectively_sold_out": false
   },
   "1736": {
