@@ -1068,7 +1068,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1786699483_7698.jpg",
     "product_budget": 30,
     "is_sold_out": false,
-    "total_count": 23,
+    "total_count": 24,
     "effectively_sold_out": false
   },
   "2248": {
@@ -1724,8 +1724,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1788352893_2053.jpg",
     "product_budget": 70,
     "is_sold_out": false,
-    "total_count": 69,
-    "effectively_sold_out": false
+    "total_count": 70,
+    "effectively_sold_out": true
   },
   "1280": {
     "name": "Fabric Whitener for White Clothes - 400g",
@@ -1756,7 +1756,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796380953_3460.jpg",
     "product_budget": 12,
     "is_sold_out": false,
-    "total_count": null,
+    "total_count": 1,
     "effectively_sold_out": false
   },
   "2269": {
