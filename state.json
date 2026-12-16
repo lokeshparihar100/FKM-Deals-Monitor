@@ -44,7 +44,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797236124_2986.jpg",
     "product_budget": 25,
     "is_sold_out": false,
-    "total_count": 5,
+    "total_count": 6,
     "effectively_sold_out": false
   },
   "2045": {
@@ -1788,7 +1788,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1793605967_9839.jpg",
     "product_budget": 10,
     "is_sold_out": false,
-    "total_count": 7,
+    "total_count": 8,
     "effectively_sold_out": false
   },
   "2225": {
@@ -1836,8 +1836,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796715507_4964.jpg",
     "product_budget": 220,
     "is_sold_out": false,
-    "total_count": 219,
-    "effectively_sold_out": false
+    "total_count": 220,
+    "effectively_sold_out": true
   },
   "2144": {
     "name": "Noir Body Perfume for Men - 150 Ml",
