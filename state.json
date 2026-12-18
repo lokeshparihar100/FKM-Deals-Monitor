@@ -956,7 +956,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795776141_8245.jpg",
     "product_budget": 98,
     "is_sold_out": false,
-    "total_count": 69,
+    "total_count": 70,
     "effectively_sold_out": false
   },
   "2409": {
@@ -1148,7 +1148,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1786711902_5105.jpg",
     "product_budget": 80,
     "is_sold_out": false,
-    "total_count": 45,
+    "total_count": 46,
     "effectively_sold_out": false
   },
   "2227": {
@@ -1852,8 +1852,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1793606496_5001.jpg",
     "product_budget": 10,
     "is_sold_out": false,
-    "total_count": 9,
-    "effectively_sold_out": false
+    "total_count": 10,
+    "effectively_sold_out": true
   },
   "1896": {
     "name": "Under Arm Roll-On - 50 Ml",
