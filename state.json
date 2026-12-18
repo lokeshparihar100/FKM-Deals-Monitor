@@ -156,8 +156,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796322465_1383.jpg",
     "product_budget": 28,
     "is_sold_out": false,
-    "total_count": 27,
-    "effectively_sold_out": false
+    "total_count": 28,
+    "effectively_sold_out": true
   },
   "2255": {
     "name": "Stainless Steel Lunch Set (Pink)",
@@ -188,7 +188,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797492533_8253.jpg",
     "product_budget": 15,
     "is_sold_out": false,
-    "total_count": 7,
+    "total_count": 8,
     "effectively_sold_out": false
   },
   "2357": {
@@ -236,7 +236,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797329260_2180.jpg",
     "product_budget": 15,
     "is_sold_out": false,
-    "total_count": 11,
+    "total_count": 12,
     "effectively_sold_out": false
   },
   "2262": {
@@ -2092,7 +2092,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796283234_6716.jpg",
     "product_budget": 150,
     "is_sold_out": false,
-    "total_count": 131,
+    "total_count": 132,
     "effectively_sold_out": false
   },
   "2200": {
@@ -2252,7 +2252,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796101093_6822.jpg",
     "product_budget": 100,
     "is_sold_out": false,
-    "total_count": 20,
+    "total_count": 21,
     "effectively_sold_out": false
   },
   "1865": {
@@ -3244,7 +3244,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1786342553_8670.jpg",
     "product_budget": 1978,
     "is_sold_out": false,
-    "total_count": 87,
+    "total_count": 88,
     "effectively_sold_out": false
   },
   "1869": {
@@ -3436,7 +3436,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797431267_2214.jpg",
     "product_budget": 2000,
     "is_sold_out": false,
-    "total_count": 202,
+    "total_count": 204,
     "effectively_sold_out": false
   },
   "1864": {
