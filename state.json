@@ -44,7 +44,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797236124_2986.jpg",
     "product_budget": 25,
     "is_sold_out": false,
-    "total_count": 8,
+    "total_count": 9,
     "effectively_sold_out": false
   },
   "2045": {
@@ -748,8 +748,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795777384_7871.jpg",
     "product_budget": 25,
     "is_sold_out": false,
-    "total_count": 24,
-    "effectively_sold_out": false
+    "total_count": 25,
+    "effectively_sold_out": true
   },
   "2168": {
     "name": "Teeth Whitening Combo - Whitens Teeth in 1 Use",
@@ -1084,7 +1084,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796282628_5661.jpg",
     "product_budget": 200,
     "is_sold_out": false,
-    "total_count": 60,
+    "total_count": 61,
     "effectively_sold_out": false
   },
   "2162": {
@@ -3372,7 +3372,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797431267_2214.jpg",
     "product_budget": 2000,
     "is_sold_out": false,
-    "total_count": 164,
+    "total_count": 166,
     "effectively_sold_out": false
   },
   "1866": {
