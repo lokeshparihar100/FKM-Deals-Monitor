@@ -764,7 +764,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797407565_7788.jpg",
     "product_budget": 20,
     "is_sold_out": false,
-    "total_count": 10,
+    "total_count": 11,
     "effectively_sold_out": false
   },
   "2046": {
@@ -796,8 +796,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798023243_9596.jpg",
     "product_budget": 10,
     "is_sold_out": false,
-    "total_count": 9,
-    "effectively_sold_out": false
+    "total_count": 10,
+    "effectively_sold_out": true
   },
   "2164": {
     "name": "Men Apollo - Hydrating Face & Beard Wash",
@@ -844,7 +844,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798008028_4144.jpg",
     "product_budget": 25,
     "is_sold_out": false,
-    "total_count": 18,
+    "total_count": 19,
     "effectively_sold_out": false
   },
   "2335": {
@@ -3532,7 +3532,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797654394_7573.jpg",
     "product_budget": 1000,
     "is_sold_out": false,
-    "total_count": 101,
+    "total_count": 106,
     "effectively_sold_out": false
   },
   "1277": {
