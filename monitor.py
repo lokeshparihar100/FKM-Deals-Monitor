@@ -53,7 +53,7 @@ def is_night_hours() -> bool:
 
 def fetch_deals() -> list[dict]:
     params = {
-        "select": "*,campaigns(id,store_name,brand_logo,platform,campaign_type,claim_form_id,max_claims_per_user,daily_rate_limit,claim_limit_period)",
+        "select": "id,name,slug,cashback,net_price,original_price,image,product_budget,is_sold_out,product_id,claim_form_id,campaigns(store_name,platform,campaign_type)",
         "is_live": "eq.true",
         "order":   "cashback.desc",
     }
@@ -100,7 +100,6 @@ def build_snapshot(deals: list[dict], stats_lookup: dict[str, dict]) -> dict[str
             "cashback":             d["cashback"],
             "net_price":            d["net_price"],
             "original_price":       d["original_price"],
-            "claim_link":           d["claim_link"],
             "tryouts_url":          f"https://tryouts.freekaamaal.com/deal/{d['slug']}",
             "image":                d.get("image", ""),
             "product_budget":       d.get("product_budget") or 0,
@@ -178,7 +177,7 @@ def _format_event(event: dict) -> str:
         f"[{ts}] [{event['type']}] {tag} | {d['name']} "
         f"| cashback Rs.{d['cashback']} | net Rs.{d['net_price']} "
         f"| {d['platform']}/{d['store_name']} "
-        f"| budget={d['product_budget']} | {d['claim_link']}"
+        f"| budget={d['product_budget']} | {d['tryouts_url']}"
     )
 
 
