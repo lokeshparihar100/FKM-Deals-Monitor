@@ -71,8 +71,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797508734_5380.jpg",
     "product_budget": 3,
     "is_sold_out": false,
-    "total_count": 2,
-    "effectively_sold_out": false
+    "total_count": 3,
+    "effectively_sold_out": true
   },
   "2328": {
     "name": "Liposomal Glutathione 85% 600mg ( 30 Veg Capsules )",
@@ -146,7 +146,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467493_5978.jpg",
     "product_budget": 250,
     "is_sold_out": false,
-    "total_count": 101,
+    "total_count": 102,
     "effectively_sold_out": false
   },
   "2045": {
@@ -1751,7 +1751,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1793084153_2740.jpg",
     "product_budget": 25,
     "is_sold_out": false,
-    "total_count": 17,
+    "total_count": 18,
     "effectively_sold_out": false
   },
   "2477": {
