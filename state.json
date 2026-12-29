@@ -116,7 +116,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467493_5978.jpg",
     "product_budget": 250,
     "is_sold_out": false,
-    "total_count": 148,
+    "total_count": 149,
     "effectively_sold_out": false
   },
   "2045": {
@@ -326,7 +326,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467783_1208.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 126,
+    "total_count": 128,
     "effectively_sold_out": false
   },
   "2331": {
@@ -881,7 +881,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798531341_5432.jpg",
     "product_budget": 200,
     "is_sold_out": false,
-    "total_count": 111,
+    "total_count": 114,
     "effectively_sold_out": false
   },
   "2196": {
@@ -1781,8 +1781,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797658026_8635.jpg",
     "product_budget": 11,
     "is_sold_out": false,
-    "total_count": 9,
-    "effectively_sold_out": false
+    "total_count": 11,
+    "effectively_sold_out": true
   },
   "2477": {
     "name": "My Armor Epsom Salt - 1kg",
