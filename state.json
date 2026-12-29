@@ -821,8 +821,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797486126_2153.jpg",
     "product_budget": 6,
     "is_sold_out": false,
-    "total_count": 5,
-    "effectively_sold_out": false
+    "total_count": 6,
+    "effectively_sold_out": true
   },
   "2242": {
     "name": "Ashwagandha Root Extract 500 mg ( 60 Veg Tablets )",
@@ -1841,7 +1841,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796283234_6716.jpg",
     "product_budget": 300,
     "is_sold_out": false,
-    "total_count": 167,
+    "total_count": 170,
     "effectively_sold_out": false
   },
   "2470": {
@@ -2261,8 +2261,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797507358_6295.jpg",
     "product_budget": 12,
     "is_sold_out": false,
-    "total_count": 10,
-    "effectively_sold_out": false
+    "total_count": 12,
+    "effectively_sold_out": true
   },
   "2379": {
     "name": "Natural Coco Husk Chips 500g",
