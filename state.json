@@ -101,7 +101,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798466134_6947.jpg",
     "product_budget": 80,
     "is_sold_out": false,
-    "total_count": 51,
+    "total_count": 52,
     "effectively_sold_out": false
   },
   "2499": {
@@ -146,7 +146,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467493_5978.jpg",
     "product_budget": 250,
     "is_sold_out": false,
-    "total_count": 120,
+    "total_count": 121,
     "effectively_sold_out": false
   },
   "2045": {
@@ -236,8 +236,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795179383_8835.jpg",
     "product_budget": 50,
     "is_sold_out": false,
-    "total_count": 49,
-    "effectively_sold_out": false
+    "total_count": 50,
+    "effectively_sold_out": true
   },
   "2221": {
     "name": "( Delhi-NCR Only ) My Armor Pregnancy Wedge Orthopedic Pillow",
@@ -266,8 +266,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797508497_4422.jpg",
     "product_budget": 5,
     "is_sold_out": false,
-    "total_count": 4,
-    "effectively_sold_out": false
+    "total_count": 5,
+    "effectively_sold_out": true
   },
   "2392": {
     "name": "Melatonin 5mg with L-Tryptophan 500 mg, L-Ornithine 400 mg ( 60 Capsules )",
@@ -356,7 +356,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467783_1208.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 103,
+    "total_count": 106,
     "effectively_sold_out": false
   },
   "2331": {
@@ -4181,7 +4181,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798442287_4371.jpg",
     "product_budget": 90,
     "is_sold_out": false,
-    "total_count": 7,
+    "total_count": 8,
     "effectively_sold_out": false
   },
   "2199": {
