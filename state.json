@@ -206,7 +206,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467783_1208.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 181,
+    "total_count": 182,
     "effectively_sold_out": false
   },
   "2472": {
@@ -776,8 +776,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798008028_4144.jpg",
     "product_budget": 38,
     "is_sold_out": false,
-    "total_count": 37,
-    "effectively_sold_out": false
+    "total_count": 38,
+    "effectively_sold_out": true
   },
   "2271": {
     "name": "Stainless Steel Jumbo Lunch Box",
@@ -2846,7 +2846,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798109152_6022.jpg",
     "product_budget": 15,
     "is_sold_out": false,
-    "total_count": 7,
+    "total_count": 8,
     "effectively_sold_out": false
   },
   "2425": {
