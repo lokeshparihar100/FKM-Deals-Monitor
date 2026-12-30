@@ -101,7 +101,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467493_5978.jpg",
     "product_budget": 250,
     "is_sold_out": false,
-    "total_count": 208,
+    "total_count": 209,
     "effectively_sold_out": false
   },
   "2045": {
@@ -701,8 +701,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796282628_5661.jpg",
     "product_budget": 170,
     "is_sold_out": false,
-    "total_count": 169,
-    "effectively_sold_out": false
+    "total_count": 170,
+    "effectively_sold_out": true
   },
   "2250": {
     "name": "Gentle Face Cleanser 250ml - 2% Bio-Ceramide + 2% Glycerol",
@@ -1751,7 +1751,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1788351841_7340.jpg",
     "product_budget": 24,
     "is_sold_out": false,
-    "total_count": 5,
+    "total_count": 6,
     "effectively_sold_out": false
   },
   "1054": {
@@ -3011,7 +3011,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1791372131_5621.jpg",
     "product_budget": 10,
     "is_sold_out": false,
-    "total_count": 2,
+    "total_count": 3,
     "effectively_sold_out": false
   },
   "407": {
