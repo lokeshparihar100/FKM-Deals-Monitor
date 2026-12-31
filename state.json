@@ -56,7 +56,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795511962_3525.jpg",
     "product_budget": 495,
     "is_sold_out": false,
-    "total_count": 174,
+    "total_count": 175,
     "effectively_sold_out": false
   },
   "2501": {
@@ -704,21 +704,6 @@
     "total_count": 5,
     "effectively_sold_out": true
   },
-  "2464": {
-    "name": "Magnesium Glycinate 2000mg Supplement - 90 Veg Tablets",
-    "store_name": "Carbamideforte",
-    "platform": "Amazon",
-    "campaign_type": "rating",
-    "cashback": 449,
-    "net_price": 50,
-    "original_price": 499,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/magnesium-glycinate-2000mg-supplement-90-veg-tablets-my1g1xkg",
-    "image": "https://images.freekaamaal.com/product-images/product_1798109615_7044.jpg",
-    "product_budget": 14,
-    "is_sold_out": false,
-    "total_count": 8,
-    "effectively_sold_out": false
-  },
   "2444": {
     "name": "Food Wrapping Paper Sheets (Rectangle) - 100 Pcs",
     "store_name": "Veigo",
@@ -732,6 +717,21 @@
     "product_budget": 25,
     "is_sold_out": false,
     "total_count": 13,
+    "effectively_sold_out": false
+  },
+  "2464": {
+    "name": "Magnesium Glycinate 2000mg Supplement - 90 Veg Tablets",
+    "store_name": "Carbamideforte",
+    "platform": "Amazon",
+    "campaign_type": "rating",
+    "cashback": 449,
+    "net_price": 50,
+    "original_price": 499,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/magnesium-glycinate-2000mg-supplement-90-veg-tablets-my1g1xkg",
+    "image": "https://images.freekaamaal.com/product-images/product_1798109615_7044.jpg",
+    "product_budget": 14,
+    "is_sold_out": false,
+    "total_count": 8,
     "effectively_sold_out": false
   },
   "2287": {
@@ -761,23 +761,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794577436_6413.jpg",
     "product_budget": 110,
     "is_sold_out": false,
-    "total_count": 77,
+    "total_count": 78,
     "effectively_sold_out": false
-  },
-  "2417": {
-    "name": "Female Only - Dark Spell Kajal + Liquid Eyeliner Combo",
-    "store_name": "Sotrue",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 404,
-    "net_price": 45,
-    "original_price": 449,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/dark-spell-kajal-liquid-eyeliner-combo-mxtz6k0w",
-    "image": "https://images.freekaamaal.com/product-images/product_1797658026_8635.jpg",
-    "product_budget": 11,
-    "is_sold_out": false,
-    "total_count": 11,
-    "effectively_sold_out": true
   },
   "2456": {
     "name": "Biotin Tablets for Hair Growth - 90 Veg Tablets",
@@ -792,6 +777,21 @@
     "product_budget": 12,
     "is_sold_out": false,
     "total_count": 12,
+    "effectively_sold_out": true
+  },
+  "2417": {
+    "name": "Female Only - Dark Spell Kajal + Liquid Eyeliner Combo",
+    "store_name": "Sotrue",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 404,
+    "net_price": 45,
+    "original_price": 449,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/dark-spell-kajal-liquid-eyeliner-combo-mxtz6k0w",
+    "image": "https://images.freekaamaal.com/product-images/product_1797658026_8635.jpg",
+    "product_budget": 11,
+    "is_sold_out": false,
+    "total_count": 11,
     "effectively_sold_out": true
   },
   "2443": {
@@ -956,7 +956,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795505699_9627.jpg",
     "product_budget": 100,
     "is_sold_out": false,
-    "total_count": 86,
+    "total_count": 87,
     "effectively_sold_out": false
   },
   "2201": {
@@ -971,22 +971,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796044484_9130.jpg",
     "product_budget": 100,
     "is_sold_out": false,
-    "total_count": 17,
-    "effectively_sold_out": false
-  },
-  "1900": {
-    "name": "2% Salicylic Acid Body Acne Wash for Men (300 ml)",
-    "store_name": "Mannlich",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 339,
-    "net_price": 0,
-    "original_price": 339,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/2-salicylic-acid-body-acne-wash-for-men-300-ml-mw0ogwat",
-    "image": "https://images.freekaamaal.com/product-images/product_1789714435_4433.jpg",
-    "product_budget": 330,
-    "is_sold_out": false,
-    "total_count": 73,
+    "total_count": 18,
     "effectively_sold_out": false
   },
   "1901": {
@@ -1002,6 +987,21 @@
     "product_budget": 330,
     "is_sold_out": false,
     "total_count": 86,
+    "effectively_sold_out": false
+  },
+  "1900": {
+    "name": "2% Salicylic Acid Body Acne Wash for Men (300 ml)",
+    "store_name": "Mannlich",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 339,
+    "net_price": 0,
+    "original_price": 339,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/2-salicylic-acid-body-acne-wash-for-men-300-ml-mw0ogwat",
+    "image": "https://images.freekaamaal.com/product-images/product_1789714435_4433.jpg",
+    "product_budget": 330,
+    "is_sold_out": false,
+    "total_count": 73,
     "effectively_sold_out": false
   },
   "2471": {
@@ -1061,7 +1061,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797420090_6277.jpg",
     "product_budget": 300,
     "is_sold_out": false,
-    "total_count": 98,
+    "total_count": 99,
     "effectively_sold_out": false
   },
   "2435": {
@@ -1106,7 +1106,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798715986_2591.jpg",
     "product_budget": 200,
     "is_sold_out": false,
-    "total_count": 67,
+    "total_count": 72,
     "effectively_sold_out": false
   },
   "1904": {
@@ -1211,7 +1211,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796283234_6716.jpg",
     "product_budget": 350,
     "is_sold_out": false,
-    "total_count": 213,
+    "total_count": 215,
     "effectively_sold_out": false
   },
   "2470": {
@@ -1421,7 +1421,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796044682_3081.jpg",
     "product_budget": 100,
     "is_sold_out": false,
-    "total_count": 46,
+    "total_count": 47,
     "effectively_sold_out": false
   },
   "2365": {
@@ -1481,7 +1481,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794566055_5431.jpg",
     "product_budget": 100,
     "is_sold_out": false,
-    "total_count": 98,
+    "total_count": 99,
     "effectively_sold_out": false
   },
   "1562": {
@@ -1512,6 +1512,21 @@
     "product_budget": 100,
     "is_sold_out": false,
     "total_count": 20,
+    "effectively_sold_out": false
+  },
+  "2506": {
+    "name": "Black Afghan Dates - 400g",
+    "store_name": "Kharifoods",
+    "platform": "Flipkart",
+    "campaign_type": "review",
+    "cashback": 231,
+    "net_price": 58,
+    "original_price": 289,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/black-afghan-dates-400g-my9xj6aw",
+    "image": "https://images.freekaamaal.com/product-images/product_1798622719_8829.jpg",
+    "product_budget": 25,
+    "is_sold_out": false,
+    "total_count": 6,
     "effectively_sold_out": false
   },
   "1870": {
@@ -1556,7 +1571,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1789042562_6633.jpg",
     "product_budget": 300,
     "is_sold_out": false,
-    "total_count": 55,
+    "total_count": 56,
     "effectively_sold_out": false
   },
   "2510": {
@@ -1571,7 +1586,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798623586_1595.jpg",
     "product_budget": 50,
     "is_sold_out": false,
-    "total_count": 19,
+    "total_count": 20,
     "effectively_sold_out": false
   },
   "1560": {
@@ -1784,21 +1799,6 @@
     "total_count": 121,
     "effectively_sold_out": false
   },
-  "2024": {
-    "name": "Dream White Toothbrush For Kids & Adults ( Pack Of 2 )",
-    "store_name": "Perfora",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 159,
-    "net_price": 0,
-    "original_price": 159,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/dream-white-toothbrush-for-kids-adults-pack-of-2-mwf10ko0",
-    "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
-    "product_budget": 500,
-    "is_sold_out": false,
-    "total_count": 336,
-    "effectively_sold_out": false
-  },
   "1874": {
     "name": "Washing Machine Descaler Tablets ( Pack Of 6 )",
     "store_name": "Homehygiene",
@@ -1812,6 +1812,21 @@
     "product_budget": 1000,
     "is_sold_out": false,
     "total_count": 104,
+    "effectively_sold_out": false
+  },
+  "2024": {
+    "name": "Dream White Toothbrush For Kids & Adults ( Pack Of 2 )",
+    "store_name": "Perfora",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 159,
+    "net_price": 0,
+    "original_price": 159,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/dream-white-toothbrush-for-kids-adults-pack-of-2-mwf10ko0",
+    "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
+    "product_budget": 500,
+    "is_sold_out": false,
+    "total_count": 336,
     "effectively_sold_out": false
   },
   "1864": {
@@ -1901,7 +1916,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1782227433_3058.jpg",
     "product_budget": 200,
     "is_sold_out": false,
-    "total_count": 41,
+    "total_count": 42,
     "effectively_sold_out": false
   },
   "2223": {
@@ -1934,21 +1949,6 @@
     "total_count": 62,
     "effectively_sold_out": false
   },
-  "2228": {
-    "name": "RebelX De Tan Soap for Men | Menthol Ice Cool Scrub Soap (100 g)",
-    "store_name": "TRU HAIR & SKIN",
-    "platform": "Flipkart",
-    "campaign_type": "review",
-    "cashback": 125,
-    "net_price": 0,
-    "original_price": 125,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/rebelx-detan-soap-kojic-acid-sandalwood-bathing-bar-100-g-mx60w4xz",
-    "image": "https://images.freekaamaal.com/product-images/product_1796209681_4263.jpg",
-    "product_budget": 200,
-    "is_sold_out": false,
-    "total_count": 72,
-    "effectively_sold_out": false
-  },
   "2229": {
     "name": "RebelX DeTan Soap | Kojic Acid & Sandalwood Bathing Bar (100 g)",
     "store_name": "TRU HAIR & SKIN",
@@ -1962,6 +1962,21 @@
     "product_budget": 200,
     "is_sold_out": false,
     "total_count": 92,
+    "effectively_sold_out": false
+  },
+  "2228": {
+    "name": "RebelX De Tan Soap for Men | Menthol Ice Cool Scrub Soap (100 g)",
+    "store_name": "TRU HAIR & SKIN",
+    "platform": "Flipkart",
+    "campaign_type": "review",
+    "cashback": 125,
+    "net_price": 0,
+    "original_price": 125,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/rebelx-detan-soap-kojic-acid-sandalwood-bathing-bar-100-g-mx60w4xz",
+    "image": "https://images.freekaamaal.com/product-images/product_1796209681_4263.jpg",
+    "product_budget": 200,
+    "is_sold_out": false,
+    "total_count": 73,
     "effectively_sold_out": false
   },
   "2361": {
