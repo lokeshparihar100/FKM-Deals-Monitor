@@ -41,7 +41,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798467493_5978.jpg",
     "product_budget": 360,
     "is_sold_out": false,
-    "total_count": 308,
+    "total_count": 309,
     "effectively_sold_out": false
   },
   "2045": {
@@ -56,7 +56,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795511962_3525.jpg",
     "product_budget": 495,
     "is_sold_out": false,
-    "total_count": 163,
+    "total_count": 165,
     "effectively_sold_out": false
   },
   "2392": {
@@ -191,7 +191,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797406983_7597.jpg",
     "product_budget": 50,
     "is_sold_out": false,
-    "total_count": 48,
+    "total_count": 49,
     "effectively_sold_out": false
   },
   "2450": {
@@ -491,7 +491,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1795512871_5685.jpg",
     "product_budget": 514,
     "is_sold_out": false,
-    "total_count": 116,
+    "total_count": 117,
     "effectively_sold_out": false
   },
   "2240": {
@@ -539,21 +539,6 @@
     "total_count": 10,
     "effectively_sold_out": false
   },
-  "2462": {
-    "name": "Zinc Picolinate with Vitamin C - 120 Tablets",
-    "store_name": "Carbamideforte",
-    "platform": "Amazon",
-    "campaign_type": "rating",
-    "cashback": 539,
-    "net_price": 60,
-    "original_price": 599,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/zinc-picolinate-with-vitamin-c-120-tablets-my1f7vqs",
-    "image": "https://images.freekaamaal.com/product-images/product_1798108228_3089.jpg",
-    "product_budget": 15,
-    "is_sold_out": false,
-    "total_count": 5,
-    "effectively_sold_out": false
-  },
   "2291": {
     "name": "Al Ameer Oud Deodorant (Set)",
     "store_name": "Mocemsa",
@@ -568,6 +553,21 @@
     "is_sold_out": false,
     "total_count": 100,
     "effectively_sold_out": true
+  },
+  "2462": {
+    "name": "Zinc Picolinate with Vitamin C - 120 Tablets",
+    "store_name": "Carbamideforte",
+    "platform": "Amazon",
+    "campaign_type": "rating",
+    "cashback": 539,
+    "net_price": 60,
+    "original_price": 599,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/zinc-picolinate-with-vitamin-c-120-tablets-my1f7vqs",
+    "image": "https://images.freekaamaal.com/product-images/product_1798108228_3089.jpg",
+    "product_budget": 15,
+    "is_sold_out": false,
+    "total_count": 5,
+    "effectively_sold_out": false
   },
   "2453": {
     "name": "Glutathione Tablets for Skin Glow - 30 Veg Tablets",
@@ -629,21 +629,6 @@
     "total_count": 113,
     "effectively_sold_out": true
   },
-  "2260": {
-    "name": "Stainless Steel Lunch Box",
-    "store_name": "Veigo",
-    "platform": "Blinkit",
-    "campaign_type": "rating",
-    "cashback": 494,
-    "net_price": 55,
-    "original_price": 549,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/stainless-steel-lunch-box-mx8v1w5q",
-    "image": "https://images.freekaamaal.com/product-images/product_1796381254_5131.jpg",
-    "product_budget": 12,
-    "is_sold_out": false,
-    "total_count": 7,
-    "effectively_sold_out": false
-  },
   "2290": {
     "name": "Mystic Ocean & Studd Body Spray Combo",
     "store_name": "Mocemsa",
@@ -657,6 +642,21 @@
     "product_budget": 100,
     "is_sold_out": false,
     "total_count": 88,
+    "effectively_sold_out": false
+  },
+  "2260": {
+    "name": "Stainless Steel Lunch Box",
+    "store_name": "Veigo",
+    "platform": "Blinkit",
+    "campaign_type": "rating",
+    "cashback": 494,
+    "net_price": 55,
+    "original_price": 549,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/stainless-steel-lunch-box-mx8v1w5q",
+    "image": "https://images.freekaamaal.com/product-images/product_1796381254_5131.jpg",
+    "product_budget": 12,
+    "is_sold_out": false,
+    "total_count": 7,
     "effectively_sold_out": false
   },
   "2344": {
@@ -719,21 +719,6 @@
     "total_count": 5,
     "effectively_sold_out": true
   },
-  "2464": {
-    "name": "Magnesium Glycinate 2000mg Supplement - 90 Veg Tablets",
-    "store_name": "Carbamideforte",
-    "platform": "Amazon",
-    "campaign_type": "rating",
-    "cashback": 449,
-    "net_price": 50,
-    "original_price": 499,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/magnesium-glycinate-2000mg-supplement-90-veg-tablets-my1g1xkg",
-    "image": "https://images.freekaamaal.com/product-images/product_1798109615_7044.jpg",
-    "product_budget": 14,
-    "is_sold_out": false,
-    "total_count": 6,
-    "effectively_sold_out": false
-  },
   "2444": {
     "name": "Food Wrapping Paper Sheets (Rectangle) - 100 Pcs",
     "store_name": "Veigo",
@@ -747,6 +732,21 @@
     "product_budget": 25,
     "is_sold_out": false,
     "total_count": 12,
+    "effectively_sold_out": false
+  },
+  "2464": {
+    "name": "Magnesium Glycinate 2000mg Supplement - 90 Veg Tablets",
+    "store_name": "Carbamideforte",
+    "platform": "Amazon",
+    "campaign_type": "rating",
+    "cashback": 449,
+    "net_price": 50,
+    "original_price": 499,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/magnesium-glycinate-2000mg-supplement-90-veg-tablets-my1g1xkg",
+    "image": "https://images.freekaamaal.com/product-images/product_1798109615_7044.jpg",
+    "product_budget": 14,
+    "is_sold_out": false,
+    "total_count": 6,
     "effectively_sold_out": false
   },
   "2287": {
@@ -764,21 +764,6 @@
     "total_count": 5,
     "effectively_sold_out": true
   },
-  "2276": {
-    "name": "Premium Zahidi Dates, 500 g + Premium Almonds - Protein Rich Badam Dry Fruit, 200 g",
-    "store_name": "Kharifoods",
-    "platform": "BigBasket",
-    "campaign_type": "review",
-    "cashback": 424,
-    "net_price": 106,
-    "original_price": 530,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/premium-zahidi-dates-khajoor-500-g-mxeat06e",
-    "image": "https://images.freekaamaal.com/product-images/product_1796715870_8058.jpg",
-    "product_budget": 100,
-    "is_sold_out": false,
-    "total_count": 100,
-    "effectively_sold_out": true
-  },
   "2025": {
     "name": "Teeth Whitening Combo ( 75g Paste Combo + 10 Ml Serum )",
     "store_name": "Perfora",
@@ -792,6 +777,21 @@
     "product_budget": 110,
     "is_sold_out": false,
     "total_count": 75,
+    "effectively_sold_out": false
+  },
+  "2456": {
+    "name": "Biotin Tablets for Hair Growth - 90 Veg Tablets",
+    "store_name": "Carbamideforte",
+    "platform": "Amazon",
+    "campaign_type": "rating",
+    "cashback": 404,
+    "net_price": 45,
+    "original_price": 449,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/biotin-tablets-for-hair-growth-90-veg-tablets-my1ep6lj",
+    "image": "https://images.freekaamaal.com/product-images/product_1798107358_3756.jpg",
+    "product_budget": 12,
+    "is_sold_out": false,
+    "total_count": 9,
     "effectively_sold_out": false
   },
   "2417": {
@@ -808,21 +808,6 @@
     "is_sold_out": false,
     "total_count": 11,
     "effectively_sold_out": true
-  },
-  "2456": {
-    "name": "Biotin Tablets for Hair Growth - 90 Veg Tablets",
-    "store_name": "Carbamideforte",
-    "platform": "Amazon",
-    "campaign_type": "rating",
-    "cashback": 404,
-    "net_price": 45,
-    "original_price": 449,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/biotin-tablets-for-hair-growth-90-veg-tablets-my1ep6lj",
-    "image": "https://images.freekaamaal.com/product-images/product_1798107358_3756.jpg",
-    "product_budget": 12,
-    "is_sold_out": false,
-    "total_count": 9,
-    "effectively_sold_out": false
   },
   "2443": {
     "name": "Food Wrapping Paper Sheets (Square) - 100 Pcs",
@@ -854,21 +839,6 @@
     "total_count": 5,
     "effectively_sold_out": true
   },
-  "2480": {
-    "name": "Passport Holder for Men & Women",
-    "store_name": "Walletkart",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 392,
-    "net_price": 98,
-    "original_price": 490,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/passport-holder-for-men-women-my73fsk8",
-    "image": "https://images.freekaamaal.com/product-images/product_1798451236_1513.jpg",
-    "product_budget": 5,
-    "is_sold_out": false,
-    "total_count": 5,
-    "effectively_sold_out": true
-  },
   "2484": {
     "name": "Wallet for Men with Name",
     "store_name": "Walletkart",
@@ -884,19 +854,19 @@
     "total_count": 5,
     "effectively_sold_out": true
   },
-  "2231": {
-    "name": "RebelX Kojic Soap | Detan & Exfoliating Bath Bar | Natural Loofah | MINT | (300 g)",
-    "store_name": "TRU HAIR & SKIN",
-    "platform": "Flipkart",
+  "2480": {
+    "name": "Passport Holder for Men & Women",
+    "store_name": "Walletkart",
+    "platform": "Amazon",
     "campaign_type": "review",
-    "cashback": 375,
-    "net_price": 0,
-    "original_price": 375,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/rebelx-kojic-soap-detan-exfoliating-bath-bar-natural-loofah-mint-300-g-mx61aslv",
-    "image": "https://images.freekaamaal.com/product-images/product_1796210359_3600.jpg",
-    "product_budget": 125,
+    "cashback": 392,
+    "net_price": 98,
+    "original_price": 490,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/passport-holder-for-men-women-my73fsk8",
+    "image": "https://images.freekaamaal.com/product-images/product_1798451236_1513.jpg",
+    "product_budget": 5,
     "is_sold_out": false,
-    "total_count": 125,
+    "total_count": 5,
     "effectively_sold_out": true
   },
   "2230": {
@@ -911,8 +881,23 @@
     "image": "https://images.freekaamaal.com/product-images/product_1796210205_8112.jpg",
     "product_budget": 200,
     "is_sold_out": false,
-    "total_count": 135,
+    "total_count": 136,
     "effectively_sold_out": false
+  },
+  "2231": {
+    "name": "RebelX Kojic Soap | Detan & Exfoliating Bath Bar | Natural Loofah | MINT | (300 g)",
+    "store_name": "TRU HAIR & SKIN",
+    "platform": "Flipkart",
+    "campaign_type": "review",
+    "cashback": 375,
+    "net_price": 0,
+    "original_price": 375,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/rebelx-kojic-soap-detan-exfoliating-bath-bar-natural-loofah-mint-300-g-mx61aslv",
+    "image": "https://images.freekaamaal.com/product-images/product_1796210359_3600.jpg",
+    "product_budget": 125,
+    "is_sold_out": false,
+    "total_count": 125,
+    "effectively_sold_out": true
   },
   "2452": {
     "name": "Chelated Magnesium Glycinate Supplement 2000mg Per Serving - 60 Veg Tablets",
@@ -989,21 +974,6 @@
     "total_count": 17,
     "effectively_sold_out": false
   },
-  "1900": {
-    "name": "2% Salicylic Acid Body Acne Wash for Men (300 ml)",
-    "store_name": "Mannlich",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 339,
-    "net_price": 0,
-    "original_price": 339,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/2-salicylic-acid-body-acne-wash-for-men-300-ml-mw0ogwat",
-    "image": "https://images.freekaamaal.com/product-images/product_1789714435_4433.jpg",
-    "product_budget": 330,
-    "is_sold_out": false,
-    "total_count": 69,
-    "effectively_sold_out": false
-  },
   "1901": {
     "name": "De-Tan & Detox Body Wash (300 ml)",
     "store_name": "Mannlich",
@@ -1019,20 +989,20 @@
     "total_count": 84,
     "effectively_sold_out": false
   },
-  "2281": {
-    "name": "Black Pepper Banana Crispies/Chips, 50 g + Premium Afghan Anjeer, 200 g",
-    "store_name": "Kharifoods",
-    "platform": "BigBasket",
+  "1900": {
+    "name": "2% Salicylic Acid Body Acne Wash for Men (300 ml)",
+    "store_name": "Mannlich",
+    "platform": "Amazon",
     "campaign_type": "review",
-    "cashback": 338,
-    "net_price": 85,
-    "original_price": 423,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/kharifoods-combo-offer-mxebzm8f",
-    "image": "https://images.freekaamaal.com/product-images/product_1796718097_8091.jpg",
-    "product_budget": 50,
+    "cashback": 339,
+    "net_price": 0,
+    "original_price": 339,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/2-salicylic-acid-body-acne-wash-for-men-300-ml-mw0ogwat",
+    "image": "https://images.freekaamaal.com/product-images/product_1789714435_4433.jpg",
+    "product_budget": 330,
     "is_sold_out": false,
-    "total_count": 50,
-    "effectively_sold_out": true
+    "total_count": 69,
+    "effectively_sold_out": false
   },
   "2471": {
     "name": "Dumpling Squishy Toy for Kids & Adults, Random Colour",
@@ -1048,21 +1018,6 @@
     "is_sold_out": false,
     "total_count": 10,
     "effectively_sold_out": false
-  },
-  "2278": {
-    "name": "Tandoori Baked Crunch Ragi Crispies Chips, 50 g + Premium Roasted & Salted Pistachios, 200 g",
-    "store_name": "Kharifoods",
-    "platform": "BigBasket",
-    "campaign_type": "review",
-    "cashback": 335,
-    "net_price": 84,
-    "original_price": 419,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/tandoori-baked-crunch-ragi-crispies-chips-50-g-mxeb060c",
-    "image": "https://images.freekaamaal.com/product-images/product_1796717363_9331.jpg",
-    "product_budget": 100,
-    "is_sold_out": false,
-    "total_count": 100,
-    "effectively_sold_out": true
   },
   "2205": {
     "name": "2-in-1 Intimacy Aphrodisiac Chocolate for Couples",
@@ -1169,51 +1124,6 @@
     "total_count": 41,
     "effectively_sold_out": false
   },
-  "2274": {
-    "name": "Black Royal Dates, 400 g + Premium Kimia Gold Dates 400 g ( Combo )",
-    "store_name": "Kharifoods",
-    "platform": "BigBasket",
-    "campaign_type": "review",
-    "cashback": 303,
-    "net_price": 0,
-    "original_price": 303,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/black-royal-dates-400-g-mxeaks5y",
-    "image": "https://images.freekaamaal.com/product-images/product_1796715507_4964.jpg",
-    "product_budget": 300,
-    "is_sold_out": false,
-    "total_count": 278,
-    "effectively_sold_out": false
-  },
-  "1896": {
-    "name": "Under Arm Roll-On - 50 Ml",
-    "store_name": "Mannlich",
-    "platform": "Flipkart",
-    "campaign_type": "review",
-    "cashback": 299,
-    "net_price": 0,
-    "original_price": 299,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/under-arm-roll-on-50-ml-mw0o1sgo",
-    "image": "https://images.freekaamaal.com/product-images/product_1779790742_6231.jpg",
-    "product_budget": 300,
-    "is_sold_out": false,
-    "total_count": 86,
-    "effectively_sold_out": false
-  },
-  "1904": {
-    "name": "Underarm Roll-On for Men - 50 Ml",
-    "store_name": "Mannlich",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 299,
-    "net_price": 0,
-    "original_price": 299,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/underarm-roll-on-for-men-50-ml-mw0oo5r2",
-    "image": "https://images.freekaamaal.com/product-images/product_1789043482_2110.jpg",
-    "product_budget": 300,
-    "is_sold_out": false,
-    "total_count": 43,
-    "effectively_sold_out": false
-  },
   "2503": {
     "name": "Instant Stain Remover Fabric Spray - 75 Ml ( Set Of 2 )",
     "store_name": "Ethiek",
@@ -1226,7 +1136,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1788351841_7340.jpg",
     "product_budget": 24,
     "is_sold_out": false,
-    "total_count": 8,
+    "total_count": 9,
     "effectively_sold_out": false
   },
   "1054": {
@@ -1257,6 +1167,36 @@
     "product_budget": 28,
     "is_sold_out": false,
     "total_count": 18,
+    "effectively_sold_out": false
+  },
+  "1904": {
+    "name": "Underarm Roll-On for Men - 50 Ml",
+    "store_name": "Mannlich",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 299,
+    "net_price": 0,
+    "original_price": 299,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/underarm-roll-on-for-men-50-ml-mw0oo5r2",
+    "image": "https://images.freekaamaal.com/product-images/product_1789043482_2110.jpg",
+    "product_budget": 300,
+    "is_sold_out": false,
+    "total_count": 43,
+    "effectively_sold_out": false
+  },
+  "1896": {
+    "name": "Under Arm Roll-On - 50 Ml",
+    "store_name": "Mannlich",
+    "platform": "Flipkart",
+    "campaign_type": "review",
+    "cashback": 299,
+    "net_price": 0,
+    "original_price": 299,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/under-arm-roll-on-50-ml-mw0o1sgo",
+    "image": "https://images.freekaamaal.com/product-images/product_1779790742_6231.jpg",
+    "product_budget": 300,
+    "is_sold_out": false,
+    "total_count": 86,
     "effectively_sold_out": false
   },
   "2232": {
@@ -1379,6 +1319,21 @@
     "total_count": 20,
     "effectively_sold_out": false
   },
+  "1905": {
+    "name": "Anti-Acne Soap 75g ( Pack Of 2 )",
+    "store_name": "Mannlich",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 279,
+    "net_price": 0,
+    "original_price": 279,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/anti-acne-soap-75g-pack-of-2-mw0oq2r0",
+    "image": "https://images.freekaamaal.com/product-images/product_1790167269_9220.jpg",
+    "product_budget": 100,
+    "is_sold_out": false,
+    "total_count": 60,
+    "effectively_sold_out": false
+  },
   "2224": {
     "name": "Kids Bamboo Viscose Socks Any Colour ( Pack Of 2 )",
     "store_name": "Kidbea",
@@ -1409,21 +1364,6 @@
     "total_count": 25,
     "effectively_sold_out": false
   },
-  "1905": {
-    "name": "Anti-Acne Soap 75g ( Pack Of 2 )",
-    "store_name": "Mannlich",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 279,
-    "net_price": 0,
-    "original_price": 279,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/anti-acne-soap-75g-pack-of-2-mw0oq2r0",
-    "image": "https://images.freekaamaal.com/product-images/product_1790167269_9220.jpg",
-    "product_budget": 100,
-    "is_sold_out": false,
-    "total_count": 60,
-    "effectively_sold_out": false
-  },
   "2305": {
     "name": "Stella Sparkle Hoops Earrings",
     "store_name": "Estailo",
@@ -1434,21 +1374,6 @@
     "original_price": 275,
     "tryouts_url": "https://tryouts.freekaamaal.com/deal/stella-sparkle-hoops-earrings-mxirnc6k",
     "image": "https://images.freekaamaal.com/product-images/product_1796980215_1565.jpg",
-    "product_budget": 5,
-    "is_sold_out": false,
-    "total_count": 3,
-    "effectively_sold_out": false
-  },
-  "2320": {
-    "name": "Intersect Gold Hoops Earrings",
-    "store_name": "Estailo",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 271,
-    "net_price": 0,
-    "original_price": 271,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/intersect-gold-hoops-earrings-mxitnd1o",
-    "image": "https://images.freekaamaal.com/product-images/product_1796983581_7158.jpg",
     "product_budget": 5,
     "is_sold_out": false,
     "total_count": 3,
@@ -1467,6 +1392,21 @@
     "product_budget": 500,
     "is_sold_out": false,
     "total_count": 203,
+    "effectively_sold_out": false
+  },
+  "2320": {
+    "name": "Intersect Gold Hoops Earrings",
+    "store_name": "Estailo",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 271,
+    "net_price": 0,
+    "original_price": 271,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/intersect-gold-hoops-earrings-mxitnd1o",
+    "image": "https://images.freekaamaal.com/product-images/product_1796983581_7158.jpg",
+    "product_budget": 5,
+    "is_sold_out": false,
+    "total_count": 3,
     "effectively_sold_out": false
   },
   "2258": {
@@ -1529,21 +1469,6 @@
     "total_count": 16,
     "effectively_sold_out": true
   },
-  "2207": {
-    "name": "Special Edition Chocolate Gift Kit for Couples",
-    "store_name": "Nooky",
-    "platform": "Flipkart",
-    "campaign_type": "review",
-    "cashback": 266,
-    "net_price": 0,
-    "original_price": 266,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/special-edition-chocolate-gift-kit-for-couples-mx488v8u",
-    "image": "https://images.freekaamaal.com/product-images/product_1796101093_6822.jpg",
-    "product_budget": 100,
-    "is_sold_out": false,
-    "total_count": 42,
-    "effectively_sold_out": false
-  },
   "1865": {
     "name": "Washing Machine Cleaner & Descaler 180g (Pack of 3 Pouches)",
     "store_name": "Homehygiene",
@@ -1557,6 +1482,21 @@
     "product_budget": 200,
     "is_sold_out": false,
     "total_count": 50,
+    "effectively_sold_out": false
+  },
+  "2207": {
+    "name": "Special Edition Chocolate Gift Kit for Couples",
+    "store_name": "Nooky",
+    "platform": "Flipkart",
+    "campaign_type": "review",
+    "cashback": 266,
+    "net_price": 0,
+    "original_price": 266,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/special-edition-chocolate-gift-kit-for-couples-mx488v8u",
+    "image": "https://images.freekaamaal.com/product-images/product_1796101093_6822.jpg",
+    "product_budget": 100,
+    "is_sold_out": false,
+    "total_count": 42,
     "effectively_sold_out": false
   },
   "2203": {
@@ -1589,21 +1529,6 @@
     "total_count": 37,
     "effectively_sold_out": false
   },
-  "2280": {
-    "name": "Premium Walnut Kernels - Akhrot Giri, 200 g + Zesty Tomato Banana Crispies/Chips, 50 g",
-    "store_name": "Kharifoods",
-    "platform": "BigBasket",
-    "campaign_type": "review",
-    "cashback": 260,
-    "net_price": 65,
-    "original_price": 325,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/kharifoods-combo-offer-mxebu2wv",
-    "image": "https://images.freekaamaal.com/product-images/product_1796717739_9978.jpg",
-    "product_budget": 50,
-    "is_sold_out": false,
-    "total_count": 50,
-    "effectively_sold_out": true
-  },
   "1895": {
     "name": "Intimate/Private Hair Removal Cream - 100 Ml",
     "store_name": "Mannlich",
@@ -1617,21 +1542,6 @@
     "product_budget": 500,
     "is_sold_out": false,
     "total_count": 37,
-    "effectively_sold_out": false
-  },
-  "2364": {
-    "name": "Teeth Whitening Mini Combo",
-    "store_name": "Perfora",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 249,
-    "net_price": 0,
-    "original_price": 249,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/teeth-whitening-mini-combo-mxq2j1mf",
-    "image": "https://images.freekaamaal.com/product-images/product_1797421783_2504.jpg",
-    "product_budget": 300,
-    "is_sold_out": false,
-    "total_count": 10,
     "effectively_sold_out": false
   },
   "2009": {
@@ -1649,19 +1559,19 @@
     "total_count": 95,
     "effectively_sold_out": false
   },
-  "403": {
-    "name": "Red Womens Regal Red Twists Earrings",
-    "store_name": "Estailo",
+  "2364": {
+    "name": "Teeth Whitening Mini Combo",
+    "store_name": "Perfora",
     "platform": "Amazon",
     "campaign_type": "review",
-    "cashback": 248,
+    "cashback": 249,
     "net_price": 0,
-    "original_price": 248,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/red-womens-regal-red-twists-earrings-mor7vyou",
-    "image": "https://images.freekaamaal.com/product-images/product_1777900164_2558.jpg",
-    "product_budget": 8,
+    "original_price": 249,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/teeth-whitening-mini-combo-mxq2j1mf",
+    "image": "https://images.freekaamaal.com/product-images/product_1797421783_2504.jpg",
+    "product_budget": 300,
     "is_sold_out": false,
-    "total_count": 5,
+    "total_count": 11,
     "effectively_sold_out": false
   },
   "479": {
@@ -1677,6 +1587,21 @@
     "product_budget": 9,
     "is_sold_out": false,
     "total_count": 7,
+    "effectively_sold_out": false
+  },
+  "403": {
+    "name": "Red Womens Regal Red Twists Earrings",
+    "store_name": "Estailo",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 248,
+    "net_price": 0,
+    "original_price": 248,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/red-womens-regal-red-twists-earrings-mor7vyou",
+    "image": "https://images.freekaamaal.com/product-images/product_1777900164_2558.jpg",
+    "product_budget": 8,
+    "is_sold_out": false,
+    "total_count": 5,
     "effectively_sold_out": false
   },
   "1562": {
@@ -1709,21 +1634,6 @@
     "total_count": 20,
     "effectively_sold_out": false
   },
-  "2298": {
-    "name": "Fresh As Daisy Earring - Premium (black)",
-    "store_name": "Estailo",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 237,
-    "net_price": 0,
-    "original_price": 237,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/fresh-as-daisy-earring-premium-black-mxiovp2p",
-    "image": "https://images.freekaamaal.com/product-images/product_1796975584_2085.jpg",
-    "product_budget": 5,
-    "is_sold_out": false,
-    "total_count": 2,
-    "effectively_sold_out": false
-  },
   "2297": {
     "name": "Gold Petite Zircon Embrace Hoops",
     "store_name": "Estailo",
@@ -1737,6 +1647,21 @@
     "product_budget": 5,
     "is_sold_out": false,
     "total_count": null,
+    "effectively_sold_out": false
+  },
+  "2300": {
+    "name": "Gold Womens Tranquil Foliage Earrings",
+    "store_name": "Estailo",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 237,
+    "net_price": 0,
+    "original_price": 237,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/gold-womens-tranquil-foliage-earrings-mxip0t9t",
+    "image": "https://images.freekaamaal.com/product-images/product_1796975816_7254.jpg",
+    "product_budget": 5,
+    "is_sold_out": false,
+    "total_count": 1,
     "effectively_sold_out": false
   },
   "2309": {
@@ -1769,19 +1694,19 @@
     "total_count": null,
     "effectively_sold_out": false
   },
-  "2300": {
-    "name": "Gold Womens Tranquil Foliage Earrings",
+  "2298": {
+    "name": "Fresh As Daisy Earring - Premium (black)",
     "store_name": "Estailo",
     "platform": "Amazon",
     "campaign_type": "review",
     "cashback": 237,
     "net_price": 0,
     "original_price": 237,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/gold-womens-tranquil-foliage-earrings-mxip0t9t",
-    "image": "https://images.freekaamaal.com/product-images/product_1796975816_7254.jpg",
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/fresh-as-daisy-earring-premium-black-mxiovp2p",
+    "image": "https://images.freekaamaal.com/product-images/product_1796975584_2085.jpg",
     "product_budget": 5,
     "is_sold_out": false,
-    "total_count": 1,
+    "total_count": 2,
     "effectively_sold_out": false
   },
   "2310": {
@@ -1859,20 +1784,20 @@
     "total_count": 53,
     "effectively_sold_out": false
   },
-  "2282": {
-    "name": "6 In 1 Dry Fruits Trail Mix, 200 g + Oats Masala Crispies/Chips, 50 g",
+  "2510": {
+    "name": "Premium Dried Jumbo Kalmi Dates (1 x 250 g)",
     "store_name": "Kharifoods",
-    "platform": "BigBasket",
+    "platform": "Flipkart",
     "campaign_type": "review",
-    "cashback": 218,
+    "cashback": 217,
     "net_price": 55,
-    "original_price": 273,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/kharifoods-combo-offer-mxecc3xi",
-    "image": "https://images.freekaamaal.com/product-images/product_1796718245_6821.jpg",
-    "product_budget": 25,
+    "original_price": 272,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/premium-dried-jumbo-kalmi-dates-1-x-250-g-my9y2c0l",
+    "image": "https://images.freekaamaal.com/product-images/product_1798623586_1595.jpg",
+    "product_budget": 50,
     "is_sold_out": false,
-    "total_count": 25,
-    "effectively_sold_out": true
+    "total_count": 13,
+    "effectively_sold_out": false
   },
   "2308": {
     "name": "Pearlfect Earrings Pearl Dangle",
@@ -1887,21 +1812,6 @@
     "product_budget": 5,
     "is_sold_out": false,
     "total_count": 2,
-    "effectively_sold_out": false
-  },
-  "2510": {
-    "name": "Premium Dried Jumbo Kalmi Dates (1 x 250 g)",
-    "store_name": "Kharifoods",
-    "platform": "Flipkart",
-    "campaign_type": "review",
-    "cashback": 217,
-    "net_price": 55,
-    "original_price": 272,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/premium-dried-jumbo-kalmi-dates-1-x-250-g-my9y2c0l",
-    "image": "https://images.freekaamaal.com/product-images/product_1798623586_1595.jpg",
-    "product_budget": 50,
-    "is_sold_out": false,
-    "total_count": 13,
     "effectively_sold_out": false
   },
   "1560": {
@@ -1949,21 +1859,6 @@
     "total_count": 14,
     "effectively_sold_out": false
   },
-  "2425": {
-    "name": "Black Royal Seedless Dates -  400g",
-    "store_name": "Kharifoods",
-    "platform": "Flipkart",
-    "campaign_type": "review",
-    "cashback": 205,
-    "net_price": 52,
-    "original_price": 257,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/black-royal-seedless-dates-400g-mxwsp1m0",
-    "image": "https://images.freekaamaal.com/product-images/product_1797828534_2492.jpg",
-    "product_budget": 50,
-    "is_sold_out": false,
-    "total_count": 50,
-    "effectively_sold_out": true
-  },
   "2441": {
     "name": "Sweetkaramcoffee combo Offers",
     "store_name": "Sweetkaramcoffee",
@@ -1976,7 +1871,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797654394_7573.jpg",
     "product_budget": 1090,
     "is_sold_out": false,
-    "total_count": 1064,
+    "total_count": 1069,
     "effectively_sold_out": false
   },
   "2504": {
@@ -2129,21 +2024,6 @@
     "total_count": 247,
     "effectively_sold_out": false
   },
-  "1802": {
-    "name": "Tap Cleaner & Limescale Remover - 500 Ml",
-    "store_name": "Happiplanet",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 163,
-    "net_price": 0,
-    "original_price": 163,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/tap-cleaner-limescale-remover-500-ml-mvq8j3c8",
-    "image": "https://images.freekaamaal.com/product-images/product_1786342553_8670.jpg",
-    "product_budget": 1978,
-    "is_sold_out": false,
-    "total_count": 96,
-    "effectively_sold_out": false
-  },
   "1803": {
     "name": "Washing Machine Cleaner & Descaler Tablets | 8 Tablets",
     "store_name": "Happiplanet",
@@ -2157,6 +2037,21 @@
     "product_budget": 402,
     "is_sold_out": false,
     "total_count": 70,
+    "effectively_sold_out": false
+  },
+  "1802": {
+    "name": "Tap Cleaner & Limescale Remover - 500 Ml",
+    "store_name": "Happiplanet",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 163,
+    "net_price": 0,
+    "original_price": 163,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/tap-cleaner-limescale-remover-500-ml-mvq8j3c8",
+    "image": "https://images.freekaamaal.com/product-images/product_1786342553_8670.jpg",
+    "product_budget": 1978,
+    "is_sold_out": false,
+    "total_count": 97,
     "effectively_sold_out": false
   },
   "1817": {
@@ -2186,7 +2081,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 326,
+    "total_count": 327,
     "effectively_sold_out": false
   },
   "1874": {
