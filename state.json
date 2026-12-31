@@ -416,7 +416,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798531341_5432.jpg",
     "product_budget": 230,
     "is_sold_out": false,
-    "total_count": 225,
+    "total_count": 226,
     "effectively_sold_out": false
   },
   "2442": {
@@ -701,7 +701,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798107239_7121.jpg",
     "product_budget": 12,
     "is_sold_out": false,
-    "total_count": 9,
+    "total_count": 10,
     "effectively_sold_out": false
   },
   "2483": {
@@ -1391,7 +1391,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798632840_9850.jpg",
     "product_budget": 500,
     "is_sold_out": false,
-    "total_count": 211,
+    "total_count": 213,
     "effectively_sold_out": false
   },
   "2320": {
@@ -1871,8 +1871,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797654394_7573.jpg",
     "product_budget": 1090,
     "is_sold_out": false,
-    "total_count": 1086,
-    "effectively_sold_out": false
+    "total_count": 1090,
+    "effectively_sold_out": true
   },
   "2504": {
     "name": "Instant Stain Remover Fabric Spray - 75 Ml",
