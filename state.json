@@ -911,8 +911,8 @@
     "image": "https://images.freekaamaal.com/product-images/product_1797935556_5250.jpg",
     "product_budget": 9,
     "is_sold_out": false,
-    "total_count": 8,
-    "effectively_sold_out": false
+    "total_count": 9,
+    "effectively_sold_out": true
   },
   "2292": {
     "name": "Studd Body Perfume (Fresh)",
@@ -986,7 +986,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1788351841_7340.jpg",
     "product_budget": 24,
     "is_sold_out": false,
-    "total_count": 20,
+    "total_count": 21,
     "effectively_sold_out": false
   },
   "2232": {
