@@ -431,7 +431,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798790303_1634.jpg",
     "product_budget": 60,
     "is_sold_out": false,
-    "total_count": 2,
+    "total_count": 3,
     "effectively_sold_out": false
   },
   "2485": {
@@ -1241,7 +1241,7 @@
     "image": "https://images.freekaamaal.com/product-images/product_1798898198_5847.jpg",
     "product_budget": 50,
     "is_sold_out": false,
-    "total_count": null,
+    "total_count": 4,
     "effectively_sold_out": false
   },
   "1895": {
@@ -1514,20 +1514,20 @@
     "total_count": 138,
     "effectively_sold_out": false
   },
-  "2436": {
-    "name": "Kimia Gold Dates (Khajur) - 400g",
+  "2535": {
+    "name": "Premium Afghan Anjeer, 200 g + Black Pepper Banana Crispies/Chips, 50 g",
     "store_name": "Kharifoods",
-    "platform": "Blinkit",
+    "platform": "BigBasket",
     "campaign_type": "review",
     "cashback": 179,
     "net_price": 45,
     "original_price": 224,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/kimia-gold-dates-khajur-400g-mxyoajzn",
-    "image": "https://images.freekaamaal.com/product-images/product_1797943227_6773.jpg",
-    "product_budget": 100,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/premium-afghan-anjeer-200-g-black-pepper-banana-crispies-chips-50-g-myei0zwx",
+    "image": "https://images.freekaamaal.com/product-images/product_1798899001_5213.jpg",
+    "product_budget": 50,
     "is_sold_out": false,
-    "total_count": 100,
-    "effectively_sold_out": true
+    "total_count": null,
+    "effectively_sold_out": false
   },
   "2502": {
     "name": "Specialist Stain Remover – Removes Tea, Coffee, Wine & Juice Stains - 100 Ml",
@@ -1604,21 +1604,6 @@
     "total_count": 129,
     "effectively_sold_out": false
   },
-  "2024": {
-    "name": "Dream White Toothbrush For Kids & Adults ( Pack Of 2 )",
-    "store_name": "Perfora",
-    "platform": "Amazon",
-    "campaign_type": "review",
-    "cashback": 159,
-    "net_price": 0,
-    "original_price": 159,
-    "tryouts_url": "https://tryouts.freekaamaal.com/deal/dream-white-toothbrush-for-kids-adults-pack-of-2-mwf10ko0",
-    "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
-    "product_budget": 500,
-    "is_sold_out": false,
-    "total_count": 348,
-    "effectively_sold_out": false
-  },
   "1874": {
     "name": "Washing Machine Descaler Tablets ( Pack Of 6 )",
     "store_name": "Homehygiene",
@@ -1632,6 +1617,21 @@
     "product_budget": 1000,
     "is_sold_out": false,
     "total_count": 111,
+    "effectively_sold_out": false
+  },
+  "2024": {
+    "name": "Dream White Toothbrush For Kids & Adults ( Pack Of 2 )",
+    "store_name": "Perfora",
+    "platform": "Amazon",
+    "campaign_type": "review",
+    "cashback": 159,
+    "net_price": 0,
+    "original_price": 159,
+    "tryouts_url": "https://tryouts.freekaamaal.com/deal/dream-white-toothbrush-for-kids-adults-pack-of-2-mwf10ko0",
+    "image": "https://images.freekaamaal.com/product-images/product_1794577316_8349.jpg",
+    "product_budget": 500,
+    "is_sold_out": false,
+    "total_count": 348,
     "effectively_sold_out": false
   },
   "1864": {
